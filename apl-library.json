@@ -1,0 +1,20 @@
+{
+  "name": "casparser_isin",
+  "package": "casparser_isin",
+  "version": "1.0.0",
+  "title": "مكتبة casparser_isin — مكتبة casparser_isin للغة APL للغة APL",
+  "description": "مكتبة casparser_isin للغة APL. كلمات عربية للغة APL تلف حزمة casparser_isin.",
+  "entry": "casparser_isin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "casparser_isin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "casparser_isin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-casparser_isin"
+}
