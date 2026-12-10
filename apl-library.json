@@ -3,7 +3,7 @@
  "package": "casparser_isin",
  "version": "1.0.0",
  "title": "مكتبة casparser_isin للغة APL",
- "description": "مكتبة casparser_isin للغة APL. كلمات عربية للغة APL تلف حزمة casparser_isin.",
+ "description": "قاعدة بيانات ISIN لتحليل الكشوف بأسماء عربية: بناء الطلب وفحص القاعدة.",
  "entry": "casparser_isin_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
